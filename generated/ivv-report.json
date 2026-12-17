@@ -1,0 +1,24 @@
+{
+  "archive": "AppliedHodgeVol3",
+  "edition": "v2.0-Quad-Final",
+  "preprint_doi": "10.5281/zenodo.25235344",
+  "software_doi": "10.5281/zenodo.25295693",
+  "verifier": "verify_applied_hodge_vol3.py",
+  "exit_code": 0,
+  "gates_passed": "4/4",
+  "stdout": [
+    "[IVV-APPHODGE-V3-01] Symanzik T^3(L) Gauge Action, D106, Polyakov & Gauss Law",
+    "  SU(2): T^3(16) Sym=0.000260627 (15.35x, 49.06x), eps=1e-7 gain=16.94 dec, Polyakov=2.22e-16, Gauss cov=1.626e-15, tr=4.454e-16",
+    "  SU(3): T^3(16) Sym=0.000260627 (15.35x, 49.06x), eps=1e-7 gain=16.94 dec, Polyakov=4.44e-16, Gauss cov=1.391e-15, tr=1.197e-15",
+    "[IVV-APPHODGE-V3-02] All 14 Doran-Morgan Sp(4,Z) Groups, PF ODE & GW",
+    "  14/14 DM Sp(4,Z), Cayley-Hamilton, Frobenius, max D106 PF residual = 0.000e+00",
+    "  GW Octic N1..3 = [29504, 128834912, 1423720546880], P5[3,3] N1..2 = [1053, 52812]",
+    "[IVV-APPHODGE-V3-03] Genus-1 BCOV Holomorphic Anomaly & GV Integrality",
+    "  Genus-1 GV n^(1)_1..4 = [0, 0, 609250, 3721431625]",
+    "[IVV-APPHODGE-V3-04] K3 Flux Tadpole, Bareiss det=-1, ISD & 28/28 Sp(4,Z)",
+    "  Bareiss det(Q_K3)=-1, N_flux=14, detG=44, |G3^2|_D106=5.916e-31, 28/28 Sp(4,Z) flux inv PASS",
+    "  SHA256(AppliedHodgeVol3.lean) = 67985c9bd603d6f2db838e2c3f7f1c1d9e409dc313d97047ebee53695d9335db",
+    "  SHA256(verify_applied_hodge_vol3.py) = 987aae500f5928537f281065faf2aa23753fde6e3619bd78562346b9375a8d8c",
+    "ALL 4/4 IVV-APPHODGE-V3-01..04 GATES PASSED (v2.0-Quad-Final)"
+  ]
+}

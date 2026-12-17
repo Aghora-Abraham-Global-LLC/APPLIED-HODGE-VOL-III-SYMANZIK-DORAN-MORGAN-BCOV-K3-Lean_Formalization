@@ -1,0 +1,555 @@
+{
+    "archive": "AppliedHodgeVol3",
+    "edition": "v2.0-Quad-Final",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "preprint_doi": "10.5281/zenodo.25235344",
+    "software_doi": "10.5281/zenodo.25295693",
+    "theorem_count": 89,
+    "kernel_only": true,
+    "theorems": [
+        {
+            "name": "AppliedHodgeVol3.CommRingAlg.geom_sum_telescoping",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.CommRingAlg.mul_add",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.CommRingAlg.mul_zero",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.CommRingAlg.one_mul",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.CommRingAlg.sub_eq_add_sub",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.CommRingAlg.sub_mul",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.CommRingAlg.sub_self",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.DMGen.ofNat_ctorIdx",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.GaugeGrp.center_symmetry_plaq_rect_invariant",
+            "axioms": [
+                "propext"
+            ],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.GaugeGrp.center_symmetry_polyakov_transform",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.GaugeGrp.mul_assoc",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.GaugeGrp.mul_left_inv",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.GaugeGrp.mul_one",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.GaugeGrp.mul_right_inv",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.GaugeGrp.n_link_loop_gauge_covariant",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.GaugeGrp.one_mul",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.GaugeGrp.plaq_gauge_covariant",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.GaugeGrp.rect12_gauge_covariant",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.GaugeGrp.transverse_yz_xz_holonomy_trivial",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.TraceRing.add_mul",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.TraceRing.add_neg_zero",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.TraceRing.adj_adj",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.TraceRing.adj_mul",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.TraceRing.gauss_div3_covariant",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.TraceRing.gauss_div3_traceless",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.TraceRing.loop_trace_gauge_invariant",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.TraceRing.mul_add",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.TraceRing.mul_assoc",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.TraceRing.mul_one",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.TraceRing.mul_sub",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.TraceRing.one_mul",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.TraceRing.sub_eq_add_neg",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.TraceRing.sub_mul",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.TraceRing.tr_add",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.TraceRing.tr_mul_comm",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.TraceRing.tr_sub",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.TraceRing.zero_add",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.applied_hodge_v3_master_closure",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.applied_hodge_v3_quad_final_closure",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.bcov_genus1_gv_and_octic_exact",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.bcov_octic_genus1_series_and_gv_exact",
+            "axioms": [
+                "propext"
+            ],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.bcov_quintic_constants_and_series_gv_exact",
+            "axioms": [
+                "propext"
+            ],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.cmat2_concrete_gauss_covariance",
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.cmat2_su2_lie_algebra_exact",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.det4_skew4_eq_pfaffian_sq",
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.doran_morgan_14_cyclotomic_factorizations_exact",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.doran_morgan_14_frob_gamma1_all_integers_and_identity",
+            "axioms": [
+                "propext"
+            ],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.doran_morgan_14_log_frobenius_w1tilde_ode_exact",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.doran_morgan_14_pfaffians_and_mum4_exact",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.doran_morgan_14_picard_fuchs_ode_exact",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.doran_morgan_14_table_cayley_hamilton_and_dichotomy",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.doran_morgan_cicy_scales_and_N1_exact",
+            "axioms": [
+                "propext"
+            ],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.doran_morgan_gw_instanton_extraction_exact",
+            "axioms": [
+                "propext"
+            ],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.doran_morgan_mum4_strict_hierarchy",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.doran_morgan_omega_skew_and_det",
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.doran_morgan_sl4_determinants_one",
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.doran_morgan_transvection_power_law",
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.doran_morgan_universal_A_symplectic",
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.doran_morgan_universal_Ainv_symplectic",
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.doran_morgan_universal_B_symplectic",
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.doran_morgan_universal_Binv_Cinv_symplectic",
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.doran_morgan_universal_C_symplectic",
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.doran_morgan_universal_C_transvection_and_pfaffian",
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.doran_morgan_universal_frobenius_identity",
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.doran_morgan_word_flux_invariance",
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.ivv_apphodge_v3_01_gate",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.ivv_apphodge_v3_02_gate",
+            "axioms": [
+                "propext"
+            ],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.ivv_apphodge_v3_03_gate",
+            "axioms": [
+                "propext"
+            ],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.ivv_apphodge_v3_04_gate",
+            "axioms": [
+                "propext"
+            ],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.k3_e8_sylvester_all_minors_positive",
+            "axioms": [
+                "propext"
+            ],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.k3_hyperbolic_diagonalization_and_signature_3_19",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.k3_isd_cauchy_schwarz_and_tadpole_bounds",
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.k3_isd_universal_stabilization",
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.k3_lattice_rank22_even_symmetric_and_bareiss_det",
+            "axioms": [
+                "propext"
+            ],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.k3_lattice_universal_even_form",
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.k3_primitive_and_isd_witnesses_exact",
+            "axioms": [
+                "propext"
+            ],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.k3_tadpole_and_sp4_flux_invariance",
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.small_angle_cancellation_exact",
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.su2_euler_four_square_and_assoc",
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.su2_rational_unit_quat_plaq_rect_exact",
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.su3_z3_center_root_exact",
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.symanzik_c0_c1_uniquely_determined",
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.symanzik_coeffs_and_dm14_counts",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.symanzik_discrete_plane_wave_orthogonality_L3_L4_L8",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.symanzik_lattice_counts_exact",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.symanzik_sinc2_remainder_q_exact",
+            "axioms": [],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.symanzik_universal_taylor_coeffs",
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.symplectic_mul_closed",
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "kernel_only": true
+        },
+        {
+            "name": "AppliedHodgeVol3.symplectic_pow_closed",
+            "axioms": [
+                "propext",
+                "Quot.sound"
+            ],
+            "kernel_only": true
+        }
+    ]
+}
